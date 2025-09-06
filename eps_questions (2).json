@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "section": "reading",
+    "text": "[1-4] 다음 그림을 보고 맛는 단어나 문장을 고르십시오.",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q1.png\"",
+    "options": [
+      "그라이더",
+      "대패",
+      "끌",
+      "클램프"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "section": "reading",
+    "text": "[1-4] 다음 그림을 보고 맛는 단어나 문장을 고르십시오",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q2.jpeg\"",
+    "options": [
+      "후박",
+      "무",
+      "배추",
+      "감자"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 3,
+    "section": "reading",
+    "text": "[1-4] 다음 그림을 보고 맛는 단어나 문장을 고르십시오.",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q3.png\"",
+    "options": [
+      "땅을 파고 있습니다.",
+      "관을 배치하고 있습니다.",
+      "과을 연결하고 있습니다.",
+      "메우고 있습니다."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 4,
+    "section": "reading",
+    "text": "[1-4] 다음 그림을 보고 맛는 단어나 문장을 고르십시오.",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q4.png\"",
+    "options": [
+      "굴착기 - 땅을 파요",
+      "굴착기 - 흙을 깎아요.",
+      "콘크리트 믹서 - 콘크리트를 다져요.콘크리트 믹서 - 콘크리트를 다져요.",
+      "콘크리트 믹서 - 콘크리트를 운반해요."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 5,
+    "section": "reading",
+    "text": "[5-6] 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+    "audio": null,
+    "image": null,
+    "options": [
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 132017.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 132505.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 132620.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 132721.png\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "section": "reading",
+    "text": "[5-6] 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+    "audio": null,
+    "image": null,
+    "options": [
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 133145.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 133156.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 133205.png\"",
+      "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 133213.png\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 7,
+    "section": "reading",
+    "text": "다음은 김지수님의 약봉투입니다. 야봉투의 대한 맞는 것이 무엇입니까?",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q7.png\"",
+    "options": [
+      "약은 식사 전에 먹어야 합니다.",
+      "얏은 하루에 두 번 먹어야 합니다.",
+      "약은 나흘동안 먹어야 합니다.",
+      "한 번에 2 포씩을 복용해야 합니다."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 8,
+    "section": "reading",
+    "text": "다음 단어와 관계있는 것은 무엇입니까?",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 135112.png\"",
+    "options": [
+      "로더",
+      "트랙터",
+      "지게차",
+      "롤러"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "section": "reading",
+    "text": "다음 단어와 관계있는 것은 무엇입니까?",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 140201.png\"",
+    "options": [
+      "유료",
+      "벌금",
+      "공짜",
+      "용돈"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 10,
+    "section": "reading",
+    "text": "다음 그래프를 보고 같은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"D:\\raw material for questions\\chapter 41-45\\Q10.png\"",
+    "options": [
+      "친구를 만나기 원히는 사람들이 제일 많습니다.",
+      "영화를 보고 싶은 사림과 산책하고 싶은 사람의 수가 같습니다.",
+      "집에서 쉬고 싶어하는 사람들이 거의 없습니다.",
+      "산책하는 싶어하는 사람들이 가장 적습니다."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 141817.png\"",
+    "options": [
+      "켜 줘야 합니다",
+      "잘라 줘야 합니다",
+      "펴 줘야 합니다",
+      "갈아 줘야 랍니다"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 12,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 143347.png\"",
+    "options": [
+      "타서하는",
+      "검사하는",
+      "해체하는",
+      "체결하는"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 165958.png\"",
+    "options": [
+      "만나서",
+      "좋아해서",
+      "만져서",
+      "배우해서"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 14,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 170934.png\"",
+    "options": [
+      "본",
+      "간",
+      "배운",
+      "받은"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 15,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "i\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 171353.png\"",
+    "options": [
+      "소음",
+      "먼지",
+      "누수",
+      "연기"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 16,
+    "section": "reading",
+    "text": "[11-16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 171833.png\"",
+    "options": [
+      "씨앗",
+      "낙엽",
+      "농약",
+      "거름"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 17,
+    "section": "reading",
+    "text": "다음 설명에 알맞은 어휘를 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 173015.png\"",
+    "options": [
+      "지게차",
+      "롤러",
+      "불도저",
+      "분무기"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 18,
+    "section": "reading",
+    "text": "다음 글을 읽고 무엇에 대한 글인지 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 173645.png\"",
+    "options": [
+      "도장 작업",
+      "연마 작업",
+      "선반 직업",
+      "포장 작업"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 19,
+    "section": "reading",
+    "text": "[19-20] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 174643.png\"",
+    "options": [
+      "거가대교는 왕복 6차로의 사장교입니다.",
+      "인천국제공항은 사막 위에 세워졌습니다.",
+      "인천대교는 세계에서 가장 긴 해상 다리입니다",
+      "리비아의 대수로 건설은 한국의 기술로 이루어졌습니다."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 20,
+    "section": "reading",
+    "text": "[19-20] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+    "audio": null,
+    "image": "\"C:\\Users\\wonki\\OneDrive\\사진\\스크린샷\\Screenshot 2025-09-05 175335.png\"",
+    "options": [
+      "한국의 섬유 산업은 한국의 산업화 시기에 시작됐습니다",
+      "한국은 기능성 섬유 생산에 필요한 기술을 도입할 예정입니다.",
+      "한국의 섬유 산업은 2000년대 이전까지 어려움을 겪었습니다",
+      "한국의 화학 섬유와 편직물은 세계 시장 진출을 앞두고 있습니다."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
+    "section": "listening",
+    "text": "[21-22] 들은 것을 고르십싱오.",
+    "audio": "\"C:\\Users\\wonki\\Downloads\\luvvoice.com-20250906-JvNMen.mp3\"",
+    "image": null,
+    "options": [
+      "제일",
+      "채팅",
+      "세일",
+      "메일"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "section": "listening",
+    "text": "[21-22] 들은 것을 고르십싱오.",
+    "audio": "\"C:\\Users\\wonki\\Downloads\\luvvoice.com-20250906-f0z0Qt.mp3\"",
+    "image": null,
+    "options": [
+      "푹",
+      "목",
+      "쯕",
+      "꼭"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 23,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q21\\luvvoice.com-20250906-n8nfey.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q21\\A.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q21\\B.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q21\\C.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q21\\D.png\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q22\\luvvoice.com-20250906-TWwJIp.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q22\\A.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q22\\C.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q22\\d.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q22\\C.png\""
+    ],
+    "answer": 3
+  },
+  {
+    "id": 25,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q25\\luvvoice.com-20250906-DAvhmc.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q25\\a.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q25\\b.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q25\\c.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q25\\d.png\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q26\\luvvoice.com-20250906-DKBFkV.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q26\\a.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q26\\b.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q26\\c.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q26\\d.png\""
+    ],
+    "answer": 2
+  },
+  {
+    "id": 27,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q27\\luvvoice.com-20250906-PUiO6a.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q27\\가깝다.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q27\\사이가 나쁘다.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q27\\사이가 좋다.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q27\\서로 위해 주다.png\""
+    ],
+    "answer": 2
+  },
+  {
+    "id": 28,
+    "section": "listening",
+    "text": "[23-28] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q28\\luvvoice.com-20250906-W4cBsE.mp3\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q28\\변색되다.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q28\\오염되다.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q28\\원사.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q28\\측정하다.png\""
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "section": "listening",
+    "text": "[29-32] 다음을 듣고 질문에 알맛은 대답을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q29\\qst.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q29\\a.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q29\\b.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q29\\c.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q29\\d.wav\""
+    ],
+    "answer": 2
+  },
+  {
+    "id": 30,
+    "section": "listening",
+    "text": "[29-32] 다음을 듣고 질문에 알맛은 대답을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q30\\qst.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q30\\a.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q30\\b.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q30\\c.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q30\\d.wav\""
+    ],
+    "answer": 2
+  },
+  {
+    "id": 31,
+    "section": "listening",
+    "text": "[29-32] 다음을 듣고 질문에 알맛은 대답을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q31\\qst.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q31\\a.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q31\\b.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q31\\c.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q31\\d.wav\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "section": "listening",
+    "text": "[29-32] 다음을 듣고 질문에 알맛은 대답을 고르십시오",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q32\\qst.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q32\\a.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q32\\b.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q32\\c.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q32\\d.wav\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "section": "listening",
+    "text": "다음을 듣고 이어지는 말을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q33\\qst.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q33\\a.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q33\\b.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q33\\c.wav\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q33\\d.wav\""
+    ],
+    "answer": 3
+  },
+  {
+    "id": 34,
+    "section": "listening",
+    "text": "[34-36] 다음을 듣고 들은 내용과 관계있는 그님을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q34\\listening 34.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q34\\a.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q34\\b.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q34\\c.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q34\\d.png\""
+    ],
+    "answer": 3
+  },
+  {
+    "id": 35,
+    "section": "listening",
+    "text": "[34-36] 다음을 듣고 들은 내용과 관계있는 그님을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q35\\listening 35.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q35\\a.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q35\\b.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q35\\c.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q35\\d.png\""
+    ],
+    "answer": 3
+  },
+  {
+    "id": 36,
+    "section": "listening",
+    "text": "[34-36] 다음을 듣고 들은 내용과 관계있는 그님을 고르십시오.",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q36\\listening.wav\"",
+    "image": null,
+    "options": [
+      "\"D:\\raw material for questions\\chapter 41-45\\Q36\\a.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q36\\b.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q36\\c.png\"",
+      "\"D:\\raw material for questions\\chapter 41-45\\Q36\\d.png\""
+    ],
+    "answer": 1
+  },
+  {
+    "id": 37,
+    "section": "listening",
+    "text": "[37-40] 다음을 듣고 징문에 알맛은 대답을 고르십시오.\n\n37. 두 사람은 무엇에 대해 말하고 있습니까?",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q37.wav\"",
+    "image": null,
+    "options": [
+      "원사 염색",
+      "원사 관리",
+      "원사 구입",
+      "원사 포장"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 38,
+    "section": "listening",
+    "text": "[37-40] 다음을 듣고 징문에 알맛은 대답을 고르십시오.\n\n\n38. 여자는 왜 창고에 갑니까?",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q38.wav\"",
+    "image": null,
+    "options": [
+      "페인트를 갖다 놓으려고",
+      "페인트를 가져오려고",
+      "작업 도구를 갖다 놓으려고",
+      "작업 도구를 가져오려고"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "section": "listening",
+    "text": "[37-40] 다음을 듣고 징문에 알맛은 대답을 고르십시오.\n\n39. 다음 중 들은 내용과 같은 것은 무엇입니까?",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q39.wav\"",
+    "image": null,
+    "options": [
+      "거푸집 설치를 완료했습니다.",
+      "오늘 콘크리트를 타설합니다.",
+      "콘크리트 믹서가 공사장에 도착했습니다",
+      "콘크리트 타설 후에 거푸집을 조립합니다."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "section": "listening",
+    "text": "[37-40] 다음을 듣고 징문에 알맛은 대답을 고르십시오.\n\n40. 다음 중 들은 내용과 같은 것은 무엇입니까?",
+    "audio": "\"D:\\raw material for questions\\chapter 41-45\\Q40.wav\"",
+    "image": null,
+    "options": [
+      "남자는 밭이 어디인지 모릅니다.",
+      "여자는 삽을 가지고 밭에 갈 것입니다.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "남자는 비닐을 밭에 가져다 두었습니다.",
+      "여자는 창고에 가서 삽을 찾아왔습니다."
+    ],
+    "answer": 2
+  }
+]

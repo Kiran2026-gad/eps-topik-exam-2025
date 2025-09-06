@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EPS TOPIK Practice Exam</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; }
+    .question { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; border-radius: 8px; }
+    .options label { display: block; margin: 5px 0; }
+    .submit-btn { padding: 10px 20px; margin: 20px 0; font-size: 16px; }
+    .result { font-weight: bold; font-size: 18px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <h1>EPS TOPIK Practice Exam</h1>
+  <input type="file" id="fileInput" accept=".json"><br><br>
+  <div id="exam"></div>
+  <button class="submit-btn" onclick="submitExam()">Submit</button>
+  <div class="result" id="result"></div>
+
+<script>
+let questions = [];
+
+document.getElementById('fileInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  const reader = new FileReader();
+  reader.onload = function() {
+    questions = JSON.parse(reader.result);
+    renderExam();
+  };
+  reader.readAsText(file);
+});
+
+function renderExam() {
+  const examDiv = document.getElementById('exam');
+  examDiv.innerHTML = "";
+  questions.forEach((q, index) => {
+    const qDiv = document.createElement("div");
+    qDiv.className = "question";
+    qDiv.innerHTML = `
+      <p><b>Q${index+1}.</b> ${q.text || ""}</p>
+      ${q.image ? `<img src="${q.image}" style="max-width:200px;">` : ""}
+      ${q.audio ? `<audio controls src="${q.audio}"></audio>` : ""}
+      <div class="options">
+        <label><input type="radio" name="q${index}" value="0"> ${q.optionA || "Option A"}</label>
+        <label><input type="radio" name="q${index}" value="1"> ${q.optionB || "Option B"}</label>
+        <label><input type="radio" name="q${index}" value="2"> ${q.optionC || "Option C"}</label>
+        <label><input type="radio" name="q${index}" value="3"> ${q.optionD || "Option D"}</label>
+      </div>
+    `;
+    examDiv.appendChild(qDiv);
+  });
+}
+
+function submitExam() {
+  let score = 0;
+  questions.forEach((q, index) => {
+    const selected = document.querySelector(`input[name="q${index}"]:checked`);
+    if (selected && parseInt(selected.value) === q.ans) {
+      score++;
+    }
+  });
+  document.getElementById("result").innerText = `Your Score: ${score} / ${questions.length}`;
+}
+</script>
+
+</body>
+</html>
